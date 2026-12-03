@@ -1,3 +1,12 @@
 node_modules
 out
 .DS_Store
+# YouTube downloads (copyrighted, re-fetch with scripts/fetch_iconic.sh)
+public/musk/iconic/*.mp4
+# compiled from scripts/cutout.swift
+scripts/cutout
+# copies of the third-party reference reel (frames, transcript) stay local only
+ref/**/*.jpg
+ref/**/*.png
+ref/reference_transcript.txt
+REFERENCE_TEARDOWN.private.md

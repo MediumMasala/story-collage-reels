@@ -39,14 +39,15 @@ export const SHOTS: Shot[] = [
     dur: 78,
     bg: "img/s1_bg.png",
     fg: "img/s1_fg.png",
-    bgScale: [1.16, 1.08],
-    fgScale: [1.1, 1.0],
+    // fg never smaller than bg (same origin + drift) so the inpainted hole never shows
+    bgScale: [1.14, 1.08],
+    fgScale: [1.14, 1.17],
     drift: [0, -10],
-    fgDrift: [30, 0],
+    fgDrift: [0, -10],
     originY: 62,
     captions: [
-      { text: "In 1946,", at: 6, x: 110, y: 470, size: 70, variant: "paper", rotate: -2 },
-      { text: "Kaira's farmers", at: 18, x: 150, y: 560, size: 118, variant: "teal" },
+      { text: "In 1946,", at: 6, x: 110, y: 318, size: 70, variant: "paper", rotate: -2 },
+      { text: "Kaira's farmers", at: 18, x: 150, y: 404, size: 118, variant: "teal" },
     ],
   },
   {
@@ -78,11 +79,11 @@ export const SHOTS: Shot[] = [
     dur: 78,
     bg: "img/s4_bg.png",
     fg: "img/s4_fg.png",
-    bgScale: [1.06, 1.12],
-    fgScale: [1.0, 1.06],
-    drift: [0, -14],
-    fgDrift: [10, 24],
-    originY: 60,
+    bgScale: [1.06, 1.1],
+    fgScale: [1.06, 1.14],
+    drift: [0, 0],
+    fgDrift: [0, 0],
+    originY: 32, // anchored at the turban so the push-in never lifts him into the caption
     captions: [
       { text: "That strike", at: 4, x: 130, y: 250, size: 96, variant: "paper", rotate: -1.4 },
       { text: "became Amul.", at: 20, x: 120, y: 366, size: 150, variant: "teal", rotate: -1 },
